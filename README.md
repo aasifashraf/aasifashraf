@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  Building production-grade web applications with clean architecture and a type-safety-first mindset.<br/>
-  Software Developer at <b>Chinar Quantum AI (CQAI)</b>.
+  Building backend services, cloud infrastructure, and production-grade web applications with clean architecture and a type-safety-first mindset.<br/>
+  Software Engineer at <a href="https://www.vesselx.net/"><b>Vessel X</b></a> · Previously at <b>Chinar Quantum AI (CQAI)</b>.
 </p>
 
 <p align="center">
@@ -28,12 +28,12 @@
 
 ## About
 
-I work across the full stack — from Prisma schema design and type-safe APIs to authentication, role-based access control, and data-driven dashboards. I favour a backend-first approach, obsess over Core Web Vitals, and take end-to-end ownership from schema design through Vercel production deploy.
+I work across the full stack — from backend services, cloud infrastructure, and Prisma/database schema design to type-safe APIs, role-based access control, and operator dashboards. Since November 2026, I have been working remotely as a **Software Engineer at [Vessel X](https://www.vesselx.net/)**, building backend services and APIs for VATOZ (vessel telemetry, mission, and sensor data), cloud infrastructure, and control/operator tools. Previously (April 2024 – October 2026), I worked as a Software Developer at **Chinar Quantum AI (CQAI)**.
 
-- 🧭 &nbsp;Focused on the **Next.js App Router** ecosystem and the **MERN** stack
+- 🧭 &nbsp;Focused on **Backend Systems**, **Cloud Infrastructure**, **Next.js App Router**, and the **MERN** stack
 - 🧪 &nbsp;Exploring **AI agents** (Vercel AI SDK) and **RAG** pipelines with PostgreSQL / pgvector
-- 📫 &nbsp;Reach me at **contact@aasifashraf.dev** — open to freelance, full-time, and collaboration
-- 📄 &nbsp;More at **[aasifashraf.dev/about](https://www.aasifashraf.dev/about)**
+- 📫 &nbsp;Reach me at **contact@aasifashraf.dev** — open to freelance, consulting, and technical collaboration
+- 📄 &nbsp;More at **[aasifashraf.dev/about](https://www.aasifashraf.dev/about)** &amp; **[aasifashraf.dev/experience](https://www.aasifashraf.dev/experience)**
 
 ---
 
